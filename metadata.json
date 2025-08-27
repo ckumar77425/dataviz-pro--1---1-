@@ -1,0 +1,5 @@
+{
+  "name": "DataViz Pro",
+  "description": "A powerful platform for uploading Excel files (.xls or .xlsx), analyzing the data, and generating interactive 2D and 3D charts. Users can select X and Y axes, choose chart types, and generate downloadable graphs. The platform integrates AI to provide smart insights and summary reports.",
+  "requestFramePermissions": []
+}
